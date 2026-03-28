@@ -123,7 +123,7 @@ Image available at:
 
 ## 👨‍💻 Author
 
-Saran
+Saran Senthur Suthanthran @saransenthurwork
 
 ---
 
